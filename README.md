@@ -1,4 +1,4 @@
-# ORCHID-GEM: Ontology for Radiomics, Clinical Health, and Imaging Data — Gathering, Extraction & Mapping
+# ORCHID-GEM: Ontology for Radiomics, Clinical Health, and Imaging Data — Gathering, Extracting & Mapping
 
 ## Table of Contents
   *  [Authors](#Authors)
