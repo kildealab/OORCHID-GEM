@@ -1,4 +1,4 @@
-# mCODE-MOSAICO: Multi (Radi-Dosi)Omics features Acquisition and Images Characteristics for Oncology
+# ORCHID-GEM: Ontology for Radiomics, Clinical Health, and Imaging Data — Gathering, Extraction & Mapping
 
 ## Table of Contents
   *  [Authors](#Authors)
